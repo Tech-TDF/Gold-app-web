@@ -209,7 +209,7 @@ document.addEventListener('DOMContentLoaded', () => {
 // Set APP_STORE_URL once the iOS app is published (e.g. https://apps.apple.com/app/id123456789).
 (function () {
     var PLAY_ID = 'com.tdf.tdfGIPapp';
-    var APP_STORE_URL = '';
+    var APP_STORE_URL = 'https://apps.apple.com/in/app/tdf-diamonds-gold/id6811358018';
 
     var play = document.getElementById('playstore-link');
     if (play && /Android/i.test(navigator.userAgent)) {
